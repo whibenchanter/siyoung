@@ -43,11 +43,32 @@
   text-decoration: underline;
   text-underline-offset: 3px;
 }
+.work-card {
+  display: flex;
+  flex-direction: column;
+}
 .card-meta {
+  flex: 1;
   display: flex;
   justify-content: space-between;
   padding: 10px 0 22px;
   border-bottom: 1px solid var(--line);
+}
+.card-meta p {
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+.work-context {
+  margin: 0 0 8px;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+.work-description {
+  margin: 0;
+  color: #414d85;
+  font-size: 16px;
+  line-height: 1.7;
 }
 @media (max-width: 700px) {
   .work-preview img { aspect-ratio: 16 / 9; }
