@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,follow">
+  <title>또보시영 스튜디오 포트폴리오</title>
+  <script>
+    const portfolio = new URL("./", window.location.href);
+    portfolio.searchParams.set("view", Date.now().toString(36));
+    portfolio.hash = window.location.hash;
+    window.location.replace(portfolio.href);
+  </script>
+  <noscript><meta http-equiv="refresh" content="0;url=./"></noscript>
+</head>
+<body><a href="./">또보시영 스튜디오 포트폴리오 보기</a></body>
+</html>
