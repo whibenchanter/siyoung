@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#d8dcf7">
+  <meta name="description" content="시영의 AI 영상 포트폴리오, 또보시영 스튜디오.">
+  <title>시영 | 또보시영 스튜디오</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@1,500&family=Roboto+Condensed:wght@700;800;900&family=Noto+Sans+KR:wght@400;500;600;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="또보시영 스튜디오 홈"><span class="brand-mark">S<span>✳</span></span><span>또보시영<br>스튜디오</span></a>
+    <nav aria-label="주요 메뉴"><a href="#about">스튜디오 소개</a><a href="#career">이력</a><a class="nav-pill" href="#works">작품 보기</a></nav>
+  </header>
+  <main id="home">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-meta"><span>AI VIDEO PORTFOLIO</span><span>또보시영 스튜디오</span></div>
+      <div class="hero-stage">
+        <h1 id="hero-title" class="wordmark"><span>SI</span><span>YOUNG</span></h1>
+        <div class="portrait"><img src="hero.jpg" alt="눈 내리는 장면 속 눈동이 캐릭터"></div>
+        <span class="script">Portfolio</span>
+        
+        <a class="hero-caption" href="#works">〈눈동이 비긴즈〉 중에서</a>
+      </div>
+      <div class="hero-bottom"><p>안녕하세요, 시영입니다.<br><strong>또 보고 싶은 이야기를 영상으로 만듭니다.</strong></p></div>
+    </section>
+    <section class="works section-pad" id="works" aria-labelledby="works-title">
+      
+      <div class="section-heading"><div><p class="eyebrow">영상 작품</p><h2 id="works-title">Selected <em>works.</em></h2></div></div>
+      <div class="work-grid">
+        <article class="work-card"><button class="work-image" type="button" data-video="snow-film.mp4" data-title="눈동이 비긴즈" aria-label="눈동이 비긴즈 영상 재생"><img src="snow.jpg" alt="눈동이 비긴즈 영상 장면"><span class="play" aria-hidden="true">▶</span><span class="image-foot">1:53</span></button><div class="card-meta"><div><p>CHARACTER STORY</p><h3>눈동이 비긴즈</h3><span>눈동이와 송어 총각의 첫 만남</span></div></div></article>
+        <article class="work-card"><button class="work-image" type="button" data-video="gold-film.mp4" data-title="골든타임" aria-label="골든타임 영상 재생"><img src="gold-film.png" alt="선글라스를 내린 붉은 머리 인물과 골든타임 제목"><span class="play" aria-hidden="true">▶</span><span class="image-foot">4:05</span></button><div class="card-meta"><div><p>PROJECT FILM</p><h3>골든타임</h3><span>응급환자와 병원의 연결을 주제로 한 단편 영상</span></div></div></article>
+        <article class="work-card"><button class="work-image" type="button" data-video="gold.mp4" data-title="골든타임 30초 소개" aria-label="골든타임 30초 소개 영상 재생"><img src="gold.jpg" alt="환자와 함께 병원으로 들어가는 의료진"><span class="play" aria-hidden="true">▶</span><span class="image-foot">0:30</span></button><div class="card-meta"><div><p>PROJECT FILM</p><h3>골든타임 30초 소개</h3><span>응급환자와 병원의 연결을 주제로 한 프로젝트 홍보 영상</span></div></div></article>
+      </div>
+      
+    </section>
+    <section class="about section-pad" id="about" aria-labelledby="about-title"><div class="about-content"><div><p class="eyebrow">스튜디오 소개</p><h2 id="about-title">About the<br><em>studio.</em></h2></div><div class="about-copy"><span class="asterisk">✳</span><p>안녕하세요, 시영입니다.</p><p>눈동이와 송어 총각이 만나는 눈밭에서 병원으로 향하는 구급차 안까지, 또보시영 스튜디오의 이야기는 서로 다른 곳에서 시작합니다. 이곳에 캐릭터 단편과 프로젝트 홍보 영상을 모았습니다.</p><a class="text-link" href="#works">작품 다시 보기</a></div></div><div class="about-word">또보시영 <span>STUDIO</span></div></section>
+  <section class="profile section-pad" id="career" aria-labelledby="career-title">
+  <div class="profile-head">
+    <div><p class="eyebrow">만든 사람</p><h2 id="career-title">이시영<span>또보시영 스튜디오 대표</span></h2></div>
+    <p>농협에서 4년간 은행원으로 일했습니다. 의료 AI 해커톤에서는 팀원들의 예측 결과를 하나로 합치는 도구를 직접 개발했습니다. 지금은 AI로 지역의 이야기를 영상으로 만들고, 학교와 공공기관에서 AI 활용을 가르칩니다.</p>
+  </div>
+  <div class="profile-features">
+    <article><span>2026.02 · 의료 AI</span><h3>데이콘 의료 AI 해커톤 <b>최종 1등</b></h3><p>난임 환자의 임신 성공 여부 예측 과제에서 데이터 분석과 모델링을 총괄했습니다. 팀원들이 만든 모델의 예측 순위를 조합하는 도구를 개발해 최종 1등에 올랐습니다.</p></article>
+    <article><span>2026 · 공공 프로젝트</span><h3>횡성군 사회적경제사업 <b>기술 총괄</b></h3><p>구급대원이 환자 상태를 한 번 입력하면 여러 병원에 동시에 전화를 걸어 수용 여부를 묻는 ‘골든타임’ 실증 앱을 개발했습니다.</p></article>
+  </div>
+  <div class="profile-columns">
+    <div><h3 class="profile-sub">강의와 멘토링</h3><ul class="profile-list">
+      <li><time>2026.11.02–05</time><div><strong>제천상업고등학교 · AICE Junior</strong><p>교사 연수 9차시와 학생 자격증반 16차시를 진행했습니다.</p></div></li>
+      <li><time>2026.09부터</time><div><strong>평창군 로컬 크리에이터 SNS 서포터즈 멘토</strong><p>지역 콘텐츠를 만드는 서포터즈 양성 과정 멘토</p></div></li>
+      <li><time>2026.08.12–13</time><div><strong>상일미디어중고교 교원 AI 생기부 특강</strong><p>중·고교 교사 대상 학교생활기록부 작성에 AI를 활용하는 특강 주강사</p></div></li>
+      <li><time>2026.08.04–07</time><div><strong>제주 민속자연사박물관</strong><p>초등학생 대상 AICE Future 3급 특강 보조강사</p></div></li>
+      <li><time>2026.07.28–31</time><div><strong>건축공간연구원</strong><p>건축·도시공간 정책연구를 위한 AI 활용 과정 멘토</p></div></li>
+      <li><time>2026.07</time><div><strong>아산스마트고 · 금오공고 · 부산동아공고</strong><p>아산스마트고와 부산동아공고에서 AICE Junior, 금오공고에서 AICE Associate 과정을 주강사로 진행했습니다.</p></div></li>
+    </ul></div>
+    <div><h3 class="profile-sub">개발과 실무</h3><ul class="profile-list">
+      <li><time>2026</time><div><strong>골든타임 · 응급환자 수용 가능 정보 수집 시스템</strong><p>횡성군 사회적경제사업에서 구급대원용 모바일 웹앱(PWA)과 백엔드 개발을 총괄했습니다. 병원이 전화 키패드로 답하면 Python·FastAPI 서버가 수용 여부를 SQLite에 기록하고, 구급대원은 화면에서 병원별 응답을 확인할 수 있습니다.</p></div></li>
+      <li><time>2026.02–03</time><div><strong>Sullivan · AI 복약 가이드</strong><p>처방전 사진의 글자를 인식해 복약 안내로 연결하는 서비스를 개발했습니다. 백엔드, AI 처리 작업, 문자 인식 연동과 AWS 배포를 담당했습니다.</p></div></li>
+      <li><time>2026.01</time><div><strong>심리 성향 예측 AI 해커톤</strong><p>팀장으로 실험 순서와 역할을 설계했습니다. 팀은 최종 3위와 팀워크상을 받았습니다.</p></div></li>
+      <li><time>2019.12–2023.12</time><div><strong>농협 고객금융부</strong></div></li>
+    </ul>
+    <h3 class="profile-sub credentials-title">학력과 자격</h3>
+    <ul class="qualifications"><li>전남대학교 해양경찰학과 학사</li><li>강원영상위원회 · 2026년 강원 인공지능(AI) 활용 영상콘텐츠 제작 하반기 교육 수료</li><li>오즈코딩스쿨 AI 헬스케어 초격차 캠프 1기 수료 · 종합 3위</li><li>AICE Associate · Basic · Junior · Future 1급</li></ul>
+    </div>
+  </div>
+</section>
+  </main>
+  <footer><a class="footer-brand" href="#home">또보시영 스튜디오 <span>✳</span></a><p>AI VIDEO PORTFOLIO BY SIYOUNG</p><a href="#home">맨 위로</a></footer>
+  <dialog class="video-dialog" aria-labelledby="dialog-title"><div class="dialog-head"><div><h2 id="dialog-title"></h2></div><button class="close-dialog" type="button" aria-label="영상 닫기">×</button></div><video controls playsinline preload="metadata"></video></dialog>
+</body>
+</html>
