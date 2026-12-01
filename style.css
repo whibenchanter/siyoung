@@ -232,3 +232,14 @@
   .work-card:nth-child(n+4) { grid-column: span 3; }
   .work-card:nth-child(n+4) .work-preview img { aspect-ratio: 16 / 9; }
 }
+
+.track-list { margin-top: 12px; }
+.track-list summary { width: fit-content; padding: 10px 0; font-weight: 700; cursor: pointer; }
+.track-list summary span { margin-left: .35em; color: var(--muted); font-size: .85em; }
+.track-list summary:focus-visible { outline: 3px solid #ff9d78; outline-offset: 4px; }
+.track-list ol { list-style: none; margin: 4px 0 0; padding: 0; }
+.track-list li { border-bottom: 1px solid var(--line); }
+.track-list .track-link { display: grid; grid-template-columns: 2ch minmax(0,1fr) 1em; gap: 12px; align-items: center; min-height: 44px; padding: 8px 4px; font-size: 15px; line-height: 1.5; word-break: keep-all; }
+.track-link span:first-child, .track-link span:last-child { font-size: 12px; }
+.track-link span:first-child { font-variant-numeric: tabular-nums; }
+.track-link:hover span:nth-child(2), .track-link:focus-visible span:nth-child(2) { text-decoration: underline; }
