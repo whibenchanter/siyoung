@@ -90,7 +90,51 @@
 .hero-bottom strong{font-size:clamp(18px,2.1vw,31px);letter-spacing:-.04em}
 
 .section-heading{margin:42px 0}.section-pad{padding-bottom:75px}.card-meta div>span,.about-copy{font-size:16px}.about-content{padding:70px 0 55px}.text-link,footer a{font-size:14px}
-@media(max-width:700px){.topbar nav>a:not(.nav-pill){display:inline}.hero-stage{height:clamp(225px,62vw,385px);min-height:0}.wordmark{font-size:14vw}.portrait{width:90%;height:75%;border-width:3px}.script{font-size:8.5vw;left:16%;top:44%}.hero-caption{font-size:12px;right:1%;bottom:3%}.hero{padding-top:12px;padding-bottom:32px;min-height:0}.hero-bottom{margin-top:18px}.hero-meta{font-size:12px}.hero-bottom p{font-size:15px}.about-copy{font-size:16px}.about-content{padding-top:38px}.work-grid{gap:26px}}
+@media (max-width: 700px) {
+  .topbar nav > a:not(.nav-pill) { display: inline; }
+  .hero { min-height: 0; padding-top: 12px; padding-bottom: 28px; }
+  .hero-meta { flex-wrap: wrap; gap: 4px 12px; font-size: clamp(10px, 2.8vw, 12px); padding-bottom: 12px; }
+  .hero-stage {
+    flex: none;
+    height: auto;
+    grid-template-columns: minmax(0, 1.12fr) minmax(0, 1fr);
+    grid-template-areas: "name photo" "subtitle caption";
+    align-items: end;
+    gap: 8px clamp(12px, 4vw, 22px);
+    padding: clamp(18px, 5vw, 30px) 0;
+  }
+  .wordmark { grid-area: name; font-size: clamp(42px, 12.6vw, 85px); line-height: .86; }
+  .portrait {
+    grid-area: photo;
+    justify-self: end;
+    width: 100%;
+    height: auto;
+    max-width: none;
+    max-height: none;
+    aspect-ratio: 4 / 3;
+    border-width: 3px;
+  }
+  .script, .hero-caption { position: static; align-self: start; }
+  .script {
+    grid-area: subtitle;
+    justify-self: start;
+    transform: none;
+    translate: none;
+    font-size: clamp(24px, 7vw, 45px);
+    line-height: 1.1;
+  }
+  .hero-caption { grid-area: caption; text-align: center; font-size: clamp(11px, 2.9vw, 13px); line-height: 1.45; word-break: keep-all; }
+  .hero-bottom { margin-top: 2px; }
+  .hero-bottom p { font-size: 15px; line-height: 1.55; word-break: keep-all; text-wrap: pretty; }
+  .hero-bottom strong { display: inline-block; margin-top: 5px; font-size: clamp(17px, 4.6vw, 22px); line-height: 1.45; text-wrap: balance; }
+  .works { padding-top: 32px; }
+  .works .section-heading { margin: 0 0 20px; }
+  .works .eyebrow { margin-bottom: 10px; }
+  .works .section-heading h2 { font-size: clamp(32px, 9.6vw, 60px); line-height: 1.06; }
+  .about-copy { font-size: 16px; }
+  .about-content { padding-top: 38px; }
+  .work-grid { gap: 26px; }
+}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
 
 .profile{background:#f5f5ff;padding-top:88px;word-break:keep-all}
