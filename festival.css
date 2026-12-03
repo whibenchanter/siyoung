@@ -140,6 +140,12 @@
 .contact-list dt { font-size: 13px; font-weight: 700; color: #596494; line-height: 1.9; }
 .contact-list dd { margin: 0; overflow-wrap: anywhere; }
 
+/* 김빛나 이력 */
+.profile-head.next { scroll-margin-top: 96px; margin-top: clamp(64px, 8vw, 110px); padding-top: 34px; border-top: 2px solid var(--ink); }
+.profile-head .now { margin-top: 12px; font-size: 14px; line-height: 1.7; color: #596494; }
+.profile-list .hl { display: inline-block; margin-left: 8px; padding: 1px 10px; border-radius: 999px; background: var(--ink); color: #fff; font-size: 13px; letter-spacing: 0; vertical-align: 2px; }
+.people .inline-link + .inline-link { margin-left: 16px; }
+
 @media (max-width: 1100px) {
   .facts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .fw-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -155,6 +161,7 @@
   .facts > div { padding: 16px; }
   .facts .x { font-size: 13px; }
   .work-group { scroll-margin-top: 80px; padding-top: 22px; }
+  .profile-head.next { scroll-margin-top: 80px; padding-top: 24px; }
   .mv-thumbs { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px 12px; }
   .mv-name { font-size: 14px; }
   .mv-collection h4 span { display: block; margin: 4px 0 0; }
